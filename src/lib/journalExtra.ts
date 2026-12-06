@@ -294,7 +294,7 @@ The household is two adults 24 to 64, one senior, one youth 13 to 17, and one ch
 | Outing | This family of five | What the number assumes |
 | --- | --- | --- |
 | Crestwood lights, walking | $0 | Any night from December 11 to January 2 |
-| Sleigh, five seats | $150.30 | Five times $30.06. Not December 24, 25, or 26 |
+| Sleigh, five seats | $150.30 | Five times $30.06. Ten nights only, December 11 to 27. None on December 14 to 17 or 24 to 26 |
 | City skating | $0 | Hawrelak rentals are extra. Ask for that day's price |
 | Toboggan hill | $0 | Only if the City has reopened it. Bring your own sled |
 | Strathcona snowshoes | $47.50 | Five times $9.50. Snowshoes need no day pass |
