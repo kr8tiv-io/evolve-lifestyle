@@ -8,6 +8,11 @@ export interface RelatedProduct {
 }
 
 export const RELATED_PRODUCTS: Record<string, RelatedProduct[]> = {
+  "christmas-activities-alberta-visiting-relatives": [
+    { slug: "wanderlust-cuff-beanie", why: "A dark grey ribbed cuff beanie that holds heat without the itch, the toque you lend a grandfather for the oval and let him keep for the walk back." },
+    { slug: "hearth-fleece-zip", why: "A charcoal heather zip hood with brushed-soft fleece inside, easy to open on the climb back up a hill and close when the wind finds the river." },
+    { slug: "blackout-hoodie", why: "A black heavy-blend hoodie with a dark-on-dark crest, the layer that disappears into a night of lights at the zoo or along a Crestwood block." }
+  ],
   "banff-in-december": [
     { slug: "wanderlust-cuff-beanie", why: "A dark grey ribbed cuff beanie that holds heat without the itch, and stays put for a timed market slot and a night outside." },
     { slug: "coldfront-long-sleeve", why: "A clean white long sleeve with the crest at the chest, the first layer under a shell on a cold morning at the rink or on the lift." },
