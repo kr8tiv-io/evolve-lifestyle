@@ -10,6 +10,13 @@ export interface ArticleSeo {
 }
 
 export const JOURNAL_SEO: Record<string, ArticleSeo> = {
+  "christmas-activities-alberta-visiting-relatives": {
+    "seoTitle": "Outdoor Christmas Activities Alberta for a Family Week",
+    "metaDescription": "Ten outdoor Christmas activities Alberta hosts can share with relatives who flew in, with 2026 dates, posted costs, and a plain cold-day rule.",
+    "heroWidth": 1600,
+    "heroHeight": 840,
+    "wordCount": 5444
+  },
   "banff-in-december": {
     "seoTitle": "Banff in December: The Honest Christmas Guide",
     "metaDescription": "Banff in December means short cold days, a Christmas market to December 13, 2026, Lake Louise skating, and priced Christmas dinners in town.",

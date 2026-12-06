@@ -5,6 +5,357 @@ import type { Article } from "./journal";
 
 export const EXTRA_ARTICLES: Article[] = [
   {
+    slug: "christmas-activities-alberta-visiting-relatives",
+    title: "Company Is Coming: Ten Outdoor Christmas Activities for the Relatives Who Flew In",
+    dek: "A practical week outdoors for the household hosting relatives who flew in, from Crestwood lights to a badlands walk, with who it suits and what it costs.",
+    category: "Snow",
+    readMinutes: 21,
+    hero: "/images/journal/christmas-activities-alberta-visiting-relatives/hero-clean-1600x840.webp",
+    tone: ["#0b1a2a", "#4ade80"],
+    inlineImages: [
+      "/images/journal/christmas-activities-alberta-visiting-relatives/01-riverbank-dusk-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/02-borrowed-toque-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/03-sleigh-lights-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/04-city-ice-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/05-toboggan-hill-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/06-snowshoe-forest-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/07-zoo-lights-path-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/08-legislature-lights-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/09-bird-count-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/10-calgary-lights-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/11-nordic-meadow-1600x900.webp",
+      "/images/journal/christmas-activities-alberta-visiting-relatives/12-badlands-walk-1600x900.webp"
+    ],
+    hideCaptions: true,
+    seoTitle: "Outdoor Christmas Activities Alberta for a Family Week",
+    metaDescription: "Ten outdoor Christmas activities Alberta hosts can share with relatives who flew in, with 2026 dates, posted costs, and a plain cold-day rule.",
+    ogImage: { url: "/images/journal/christmas-activities-alberta-visiting-relatives/hero-branded-1200x630.jpg", width: 1200, height: 630, alt: "A family of five walks a snowy residential street at night under trees wrapped in red and white lights, a child on a parent's shoulders and a grandfather in a dark ribbed toque" },
+    body: `By the second week of December the North Saskatchewan is usually a dark plate of ice, and a steel bridge throws a line of lamps across it. Someone in the house has just come through the door in a light jacket, with the expression of a person who does not believe a river can be solid. You can hear a bus on the high road, a dog somewhere in the valley, and the quiet that sits on snow after supper.
+
+The outdoor Christmas activities Alberta families can share with relatives who flew in are mostly free or close to it, and most of them sit in Edmonton. A Crestwood lights walk, a City oval, snowshoes east of Sherwood Park, and a night path at the Valley Zoo will carry a mixed-age group through a cold week, including a visitor who owns no winter gear. Three drives cover the rest: Calgary Zoo lights, the Canmore Nordic Centre, and a short badlands walk in Drumheller, with the museum as the warm room. Christmas Day 2026 is a Friday. Several ticketed nights close on December 24 and 25. The free hours do not.
+
+![Two relatives in winter coats and toques look across the frozen Edmonton river valley at dusk, downtown lights glowing and a steel bridge crossing the ice](#photo: Two relatives in winter coats and toques look across the frozen Edmonton river valley at dusk, downtown lights glowing and a steel bridge crossing the ice)
+
+:::box Plan it
+- **Best for:** An Edmonton or Calgary household hosting relatives through Christmas week, from kids to grandparents, including someone with no winter gear.
+- **When:** Lights from December 11, 2026 to January 2, 2027. Several paid nights close December 24 and 25. Dates and prices checked 6 December 2026.
+- **Getting there:** Seven ideas are in Edmonton or just east of it. Calgary Zoo, Canmore Nordic Centre, and Drumheller are the drives. Check 511 Alberta before those three.
+- **Budget:** Snowshoe rentals plus one Edmonton zoo-lights night start near $120 CAD for five people, before a sleigh. Rates change by date.
+- **Book ahead:** The Crestwood sleigh, both zoo light nights, the Gold Bar bird walk, and Royal Tyrrell timed tickets. A lights walk and City skating do not need a booking.
+- **Bring:** Borrowed boots, a toque, mitts, a warm mid layer, and a thermos. Rent skates or snowshoes for the week rather than buying a kit.
+:::
+
+> The useful Christmas week is a short list of things that still work when someone is eight and someone is eighty.
+
+Summer walks in the same valley are a different map, in [the hikes near Edmonton](/journal/best-hikes-near-edmonton/). The January festivals come later, in [western Canada winter adventures](/journal/western-canada-winter-adventures/). This week is the gap between them: early dark, a full house, and a short list of hours that still work outside.
+
+## Dress the visitors
+
+The front hall is the real trailhead. Boots that almost fit are lined on the mat, a teenager is holding spare mitts, and an aunt has already announced that she will not wear a toque. She will revise that position at the first corner, once the wind has made its argument. Sort the clothing before anyone sorts the calendar.
+
+![A grandfather in a wool sweater is handed a dark grey ribbed cuff toque by a smiling teenager, with borrowed boots and mitts lined up on the front hall mat](#photo: A grandfather in a wool sweater is handed a dark grey ribbed cuff toque by a smiling teenager, with borrowed boots and mitts lined up on the front hall mat)
+
+A relative who arrived from a milder city needs four things that keep the day from ending early: a shell that blocks wind, boots over a wool sock, mitts rather than thin gloves, and a toque that covers the ears. Cotton next to the skin fails once it is damp. Use a dry long sleeve of their own, then a fleece, then the shell. Borrow the boots unless the fit is hopeless.
+
+Wind chill is what bare skin feels in the wind. A bench cools only to the air temperature. Environment and Climate Change Canada adds the number when the air is at or below zero and the wind is at least 5 km/h, for today, tonight, and tomorrow only. Read the morning you leave. A windy minus 12 can feel like minus 22.
+
+> Hand the visitor a toque before you hand them a plan.
+
+If they will be out more than one evening, a mid layer of their own is the piece worth owning. A charcoal heather [Hearth Fleece Zip](/shop/hearth-fleece-zip/) is a midweight zip hood with brushed-soft fleece inside. It opens on the climb back up a hill, when everyone is suddenly too warm, and it closes when the wind finds the river. The rest of the kit can be borrowed.
+
+What to have waiting by the door:
+
+- A wind shell large enough to go over a fleece, cuffs down over the wrists
+- Boots with room for a wool sock, tried on the night they arrive
+- Mitts, plus a dry spare pair in the car
+- A toque that covers the ears
+- A thermos filled before you leave, because the hot drink is part of the route
+
+## Things to do in Edmonton at Christmas, day by day
+
+Christmas week is not ten equal days. The last Legislature show is December 19. December 24 and 25 close the sleigh, the Valley Zoo lights, and the Drumheller museum, and December 25 also closes Strathcona and Calgary's zoo lights. Crestwood stays lit. Skating depends on the morning ice.
+
+| Day | Best outdoor plan | Closed or limited |
+| --- | --- | --- |
+| Saturday, December 19 | Strathcona, then the last Legislature show or the sleigh | Bird walk is Sunday. Hills only if reopened |
+| Sunday, December 20 | Gold Bar at 1:30 pm, then zoo lights or the sleigh | No Legislature show |
+| Monday, December 21 | Canmore, with free parking and a paid ski pass, or the sleigh at home | No Legislature show. Museum closed |
+| Tuesday, December 22 | Strathcona in the afternoon, and the sleigh if you want it | Front gate locks at 4:30 pm |
+| Wednesday, December 23 | Crestwood with cars off the lane, a sleigh, or zoo lights | No Legislature show. Santa's last Calgary night |
+| Thursday, December 24 | Crestwood lights, or Calgary zoo lights | No sleigh. Valley Zoo and the museum are closed |
+| Friday, December 25 | Crestwood lights, and skating if the ice is in | No sleigh. Strathcona, both zoos, and the museum are closed |
+| Saturday, December 26 | Either zoo's lights, or the museum from 10:00 am | No sleigh. Confirm Strathcona before you drive |
+| Sunday, December 27 | The sleigh returns, and both zoo nights are on | Legislature shows are finished |
+
+A frozen lake and a rod are a different kind of day, in [ice fishing in Alberta](/journal/ice-fishing-alberta/). So is a long soak, in [the hot springs guide](/journal/best-hot-springs-western-canada/). Save both for a guest who packed for them.
+
+## Outdoor Christmas activities Alberta, close to home
+
+### Crestwood after dark
+
+After supper the sidewalks in Crestwood squeak, and candy cane posts lay red and white on the snow. A booked sleigh goes by under wool blankets, chocolate cooling in the cold. This neighbourhood has lit itself since 1968. Since 1993 the food-bank bins have taken more than 618,000 kilograms, about 20,000 kilograms a year. Walking [Candy Cane Lane](https://www.crestwoodcommunityleague.ca/candycanelane) is free, dusk to 11:00 pm, from December 11, 2026 to January 2, 2027.
+
+![A horse-drawn sleigh carries a grandmother with hot chocolate, a teenager and a child under wool blankets past candy cane posts and strings of white lights](#photo: A horse-drawn sleigh carries a grandmother with hot chocolate, a teenager and a child under wool blankets past candy cane posts and strings of white lights)
+
+Most nights cars stay on the street, so a grandparent can see the loop from a warm seat. They come off only on December 12 and 23. A leashed dog can join if it can handle horses. Sidewalks ice, parking thins, and the west side stalls, so arrive from the east.
+
+A seat is $30.06 with fees included, free on a lap under 24 months. Horses leave Isabelle Connelly Park from 6:00 pm to 8:30 pm on December 11, 12, 13, 18, 19, 20, 21, 22, 23, and 27, for 45 to 60 minutes and up to 18 people. Be there 15 minutes early. Nothing runs December 24, 25, or 26. A league cancellation refunds itself. At noon, the Blatchford forecast cancels the outing if ride-time air will be colder than minus 23 degrees Celsius. Wind chill does not count. Fire pits sit along the lane.
+
+**Suits:** Every age, from the car or on the ride, including a first look at snow.
+
+**When:** December 11, 2026 to January 2, 2027, dusk to 11:00 pm. Cars off the lane December 12 and 23.
+
+**Cost:** Free to walk. Seats are $30.06 CAD, so $150.30 for five.
+
+**Warm up:** Fire pits on the lane. After December 23, the car.
+
+**Honest limit:** Ice, tight parking, a slow west approach, and that noon air-temperature cancel.
+
+### City ice, if the morning says yes
+
+A blade at dusk, a small hand in a larger glove, teenagers already lapping, neighbours at a fire pit. City ice is free when it is actually in. A mild night can close it, so read the [outdoor ice page](https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks) with coffee. Pets stay off. Stormwater ponds are not rinks.
+
+![A grandfather holds a child's hand on a groomed outdoor skating oval at dusk while teenagers skate past and neighbours warm their hands at a fire pit](#photo: A grandfather holds a child's hand on a groomed outdoor skating oval at dusk while teenagers skate past and neighbours warm their hands at a fire pit)
+
+Hawrelak suits a visitor in shoes: pavilion 9:00 am to 10:00 pm, rentals, bumper cars, a concession, smaller ice this winter. The rental price is not posted, so ask. Loan a dark grey [Wanderlust Cuff Beanie](/shop/wanderlust-cuff-beanie/), ribbed, one size, warm without the itch. The aunt from the front hall will probably take it at the boards.
+
+Victoria's IceWay is 10:00 am to 10:00 pm, and the oval is public most of the day. In the speed-skating gaps, stay on the IceWay. Those gaps lift December 25 to January 1. The pavilion is closed after a fire, with temporary shelters in its place. No sticks there, or on the oval. Rundle shinny is only the end pad. Both parks have a fire pit and wind panels. City Hall ice is closed. Check any other sheet in the [community league directory](https://efcl.org/league-directory) that morning.
+
+**Suits:** Learners at Hawrelak, a mixed group on the IceWay, teenagers with a stick at Rundle.
+
+**When:** Only after the City calls the ice safe. Exclusive hours pause December 25 to January 1.
+
+**Cost:** $0 CAD to skate. Ask Hawrelak what rentals cost that day.
+
+**Warm up:** Hawrelak pavilion to 10:00 pm, Victoria's shelters, fire pits at Victoria and Rundle.
+
+**Honest limit:** Mild weather can close the ice. Victoria's pavilion is shut. Wrong surface, no sticks.
+
+### The hill, on the day the snow agrees
+
+A child in a toque is already running, a wooden toboggan and a blue sled in the track, a grandmother waving from the bottom because she stayed there. The [City hills](https://www.edmonton.ca/activities_parks_recreation/toboggan-hills) are Emily Murphy, Queen Elizabeth, Gallagher, Whitemud Park North, and Rundle's ACT Hill and North Hill. Parks run 5:00 am to 11:00 pm. Bring the sled. There is no rental and no lodge.
+
+![A child in a toque runs down a snowy river valley slope past a wooden toboggan and a blue plastic sled while a grandmother waves from the bottom](#photo: A child in a toque runs down a snowy river valley slope past a wooden toboggan and a blue plastic sled while a grandmother waves from the bottom)
+
+On December 6 every public hill was still closed, a thin-snow notice from November 19. Stay off the turf until the [status page](https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=7) says otherwise. If the slopes stay shut, Broadmoor in Sherwood Park allows skiing, walking, snowshoeing, and tobogganing with your own gear and no rentals, on the county [ski page](https://www.strathcona.ca/recreation-events/activities/cross-country-skiing-snowshoeing/). When a city hill opens, wear a helmet, walk up outside the lane, face forward, leave the dog at home, and skip the dark and the jumps. At Emily Murphy the way down is for the child. The climb back is not.
+
+> A hill with no snow is not a test of character. It is a closed hill.
+
+**Suits:** Kids who will repeat a run, parents who will walk it, grandparents at the bottom.
+
+**When:** Only after the City posts the hill open. Daylight. Parks 5:00 am to 11:00 pm.
+
+**Cost:** $0 CAD, plus a sled you own.
+
+**Warm up:** The car, and a thermos. No lodge.
+
+**Honest limit:** Closed for thin snow as of December 6. The climb. Wear a helmet.
+
+### First snowshoes, east of Sherwood Park
+
+Frost on the aspen, and a visitor laughing at the first steps in rented snowshoes. Then it is only a quiet trail. Strathcona Wilderness Centre, east of Sherwood Park, keeps about 12 km of groomed classic and skate track, 2.3 km lit, plus two walking and snowshoe trails. The snowshoe trail is free. Rental is $9.50.
+
+![A laughing visitor takes first steps on rented snowshoes along a frosted aspen and spruce trail, a relative with a thermos close behind](#photo: A laughing visitor takes first steps on rented snowshoes along a frosted aspen and spruce trail, a relative with a thermos close behind)
+
+Skiers need a day pass, GST included: $10.50 for adults 24 to 64, or a $25.75 family rate for up to two adults and any number of children. Classic ski packages rent for $18 for adults and $15 for children and youth. Snowshoers pay nothing for the trail.
+
+Rentals are first come, first served, for up to three hours, with photo identification. The desk runs 9:00 am to 3:30 pm, and until 7:30 pm on Tuesdays and Thursdays, with gear due back 30 minutes before closing. The [front gate locks at 4:30 pm](https://www.strathcona.ca/recreation-events/recreation-centres/strathcona-wilderness-centre/), so confirm evening access before you plan a lit-trail night. The centre is closed on December 25 and on statutory holidays, so confirm Boxing Day. Dogs are not allowed, and a bear notice dated November 5, 2026 still covers the east trails. For warming up, the Wilderness Room and the heated picnic tables on the winter patio are the places to go.
+
+**Suits:** A first-timer on rented snowshoes, a short loop for a grandparent, skate skis for a teenager.
+
+**When:** Desk hours above. Closed December 25 and on statutory holidays. Confirm Boxing Day.
+
+**Cost:** Snowshoe trail $0 CAD. Rental $9.50, so $47.50 for five. Skiing adds a day pass and ski rentals.
+
+**Warm up:** The Wilderness Room, heated patio tables, a lodge fire pit.
+
+**Honest limit:** No dogs. A bear notice on the east trails. A gate that locks at 4:30 pm.
+
+### A path of lights at the Valley Zoo
+
+Snow on a hood, a small arm pointing, lamps along a dark path. That is the Valley Zoo after dusk. [Zoominescence](https://www.edmonton.ca/attractions_events/edmonton_valley_zoo/event-days), presented by The King's University, runs November 27, 2026 to January 3, 2027, 5:00 pm to 10:00 pm, last admission 9:00 pm. Weekends throughout, plus weekday evenings December 18 to January 3, except Christmas Eve and Christmas Day. No daytime zoo beside it. Boxing Day is a Saturday, so the lights are on.
+
+![A family of five walks a snowy path lined with glowing animal lanterns, a child pointing up at a lit giraffe while snow falls](#photo: A family of five walks a snowy path lined with glowing animal lanterns, a child pointing up at a lit giraffe while snow falls)
+
+Prices include GST, and booking online by 11:59 pm the night before takes 10 percent off: $16.95 for adults 18 to 64, $13.75 for ages 13 to 17 and for seniors, and $10.50 for ages 2 to 12. At the gate those become $18.65, $15.13, and $11.55. Members and children under 24 months are free. A family of five, two adults, a senior, a teenager and a child, pays $71.90 online or $79.11 at the door. A black [Blackout Hoodie](/shop/blackout-hoodie/) is a heavy blend, crest stitched dark on dark, the layer under a shell when the evening is mostly standing. There is no building to count on. Walk the loop and finish in the car.
+
+**Suits:** A mixed-age night that is not a sport.
+
+**When:** Weekends to January 3, plus weekday evenings December 18 to January 3, except December 24 and 25.
+
+**Cost:** From $71.90 CAD online for this family, GST in. Gate price $79.11.
+
+**Warm up:** A short loop, then the car.
+
+**Honest limit:** Closed Christmas Eve and Christmas Day. No daytime zoo. Book Saturday.
+
+### The Legislature, while the music lasts
+
+The dome is lit and the path is flat, so a grandmother with a cane can take it at her own pace. The grounds were lit on December 1, and the display is free to walk.
+
+![A family with a grandmother using a cane walks a cleared path toward the Alberta Legislature Building, its dome and the reflecting pool edged in white lights at dusk](#photo: A family with a grandmother using a cane walks a cleared path toward the Alberta Legislature Building, its dome and the reflecting pool edged in white lights at dusk)
+
+[Celebrate the Season](https://www.assembly.ab.ca/visit/events/celebrate-the-season) is free in the rotunda through December 19: noon to 1:00 pm Wednesday to Friday, and 6:30 pm to 7:30 pm Friday and Saturday. West doors, security screening, limited seats, mobility needs first, then standing room. The last noon is December 18. The last evening is December 19. No show on December 23 or Christmas Eve. No end date is posted for the outdoor lights, so confirm a later walk that afternoon. During a show, the rotunda is the warm room. After the 19th, it is the car.
+
+**Suits:** Grandparents, a stroller, anyone who wants lights on flat ground.
+
+**When:** Shows December 4 to 19. Lights from December 1, end date not posted.
+
+**Cost:** $0 CAD.
+
+**Warm up:** The rotunda during a show. After December 19, the car.
+
+**Honest limit:** Screening, limited seats, last performance December 19.
+
+### Ninety minutes with the birds
+
+Low sun, spruce, binoculars, a notebook in a mitten. For one afternoon Gold Bar is a holiday ritual still held outdoors. Nature Alberta's [Christmas Bird Count for Kids](https://naturealberta.ca/christmas-bird-count-for-kids/), dated 3 December 2026, is Sunday, December 20, 1:30 pm to 3:00 pm. The tally joins the Edmonton Christmas Bird Count. Beaverhill Bird Observatory brings a live owl.
+
+![A guide points out a black-capped chickadee on a snowy spruce branch to a parent and two children holding binoculars and a notebook](#photo: A guide points out a black-capped chickadee on a snowy spruce branch to a parent and two children holding binoculars and a notebook)
+
+Register on that page. Spaces are limited, then a waitlist, so this is not a breakfast decision. Under 18 comes with a parent or guardian. No fee is listed. Dress for standing still, and pack dry mitts. Valley Zoo lights are on later the same Sunday if the teenager needs a second act. Miss December 20 and the count is gone.
+
+**Suits:** Curious children, a grandparent who would rather stand than slide.
+
+**When:** December 20, 2026, 1:30 pm to 3:00 pm only.
+
+**Cost:** No fee is listed. Register ahead.
+
+**Warm up:** The car at 3:00 pm. Zoo lights follow that Sunday.
+
+**Honest limit:** One afternoon, a waitlist, cold on the face. Under 18 does not attend alone.
+
+## Three drives that earn the tank
+
+Three drives are worth the fuel, after [511 Alberta](https://511.alberta.ca/) that morning. Calgary matters when Edmonton's zoo path is dark. Canmore is a meadow. Drumheller is a short marked hour and a real building after it.
+
+### Calgary under a million lights
+
+From the North Gate the grounds are a field of small warm bulbs, then a fire pit and a tunnel of arches, snow on three generations. [ZOOLIGHTS](https://www.calgaryzoo.com/zoolights/) runs November 13, 2026 to January 3, 2027, nightly 5:30 pm to 9:30 pm, last admission 9:00 pm, about 90 minutes and more than one million lights, the 30th season. Animal buildings are closed. December 25 is closed. Christmas Eve, Boxing Day, and New Year's Eve are open.
+
+![Three generations warm their hands around a fire pit beside a tunnel of glowing arches and animal light sculptures on a snowy night](#photo: Three generations warm their hands around a fire pit beside a tunnel of glowing arches and animal light sculptures on a snowy night)
+
+The [calendar](https://websales.calgaryzoo.com/buy/special-event/zoolights-2026) changes by date, and tickets are non-refundable. The online figure is a from-price, not an adult fare, so do not multiply it by five. On December 6, Christmas Eve started from $24.95 and Boxing Day from $21.95. North Gate parking is $14, outside the ticket. Santa's Polar Palace ends December 23. Fire pits are the warm stop. From Edmonton, take Highway 2.
+
+**Suits:** A mixed-age Calgary night, including Christmas Eve.
+
+**When:** Nightly to January 3 except December 25, 5:30 pm to 9:30 pm. Santa until December 23.
+
+**Cost:** That day's from-price, plus $14 CAD to park. Do not multiply by five.
+
+**Warm up:** Fire pits.
+
+**Honest limit:** Closed Christmas Day. Non-refundable tickets. Animal buildings shut. The from-price is not a family total.
+
+### The meadow above Canmore
+
+Early light, a wide meadow, tracks already set, the day lodge in the trees and the peaks going pink. The meadow suits every level, which matters if the skis were rented this morning. More than 65 km is groomed for classic and skate, more than 20 km on machine-made snow, 6.5 km lit, November 15, 2026 to April 30, 2027, snow allowing.
+
+![A family of four skis the groomed tracks of a wide mountain meadow at sunrise, a log day lodge with smoke rising and pink peaks behind](#photo: A family of four skis the groomed tracks of a wide mountain meadow at sunrise, a log day lodge with smoke rising and pink peaks behind)
+
+[Day passes](https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/activities/cross-country-skiing/cross-country-ski-passes/) include GST: $20 at 18 and older, $15 at 65 or older or ages 12 to 17, $10 for ages 6 to 11, free under 6. No family rate, so this group pays $80 at the Day Lodge, 9:00 am to 5:00 pm. A [Kananaskis Conservation Pass](https://www.alberta.ca/kananaskis-conservation-pass) is $15 a vehicle per day, or $90 a year for up to three vehicles, unless you drive through without stopping. December 21 and 25 waive parking. The ski fee stays.
+
+Snowshoes stay off the ski trails. The walk is an orange loop of about 3 km. The slope, rink, and disc golf are free only when the [report](https://www.albertaparks.ca/parks/kananaskis/canmore-nordic-centre-pp/trail-report/trail-report-cnc/) lists them open. On December 5 the lodge ran 9:00 am to 5:30 pm, and the meadow hut, rink, and toboggan slope were closed. Trail Sports was renting. Ask, because no price is posted. Bears are active in this valley, so make noise and stay together. Do not assume Christmas Day hours. The Day Lodge has a fireplace and the Cornerstone Cafe, open 9:00 am to 5:00 pm. Calgary comes in on the Trans-Canada. From Edmonton it is Highway 2 and a long day, so ski the meadow and stop. The town over the hill is [Banff in December](/journal/banff-in-december/).
+
+**Suits:** A family that can ski a little, or rent and stay in the meadow.
+
+**When:** November 15 to April 30, if conditions allow. Read that morning's report.
+
+**Cost:** $80 CAD in passes, GST in, plus $15 to park, or $0 to park on December 21 and 25. Rentals extra.
+
+**Warm up:** The Day Lodge fireplace and cafe. The meadow hut was closed on December 5.
+
+**Honest limit:** The rink and toboggan slope were shut on the December 5 report. No snowshoes on ski trails. Two fees. Christmas Day hours are not confirmed.
+
+### One hour in the badlands
+
+Low winter light, pale banded hills, a little snow in the grass. The walk is shorter than the highway view, and shorter is the right size for a mixed group. [Midland Provincial Park](https://www.albertaparks.ca/parks/central/midland-pp/) is day use only, on Highway 838 about 6 km west of Drumheller. Cougars live here. Stay on marked paths.
+
+![A parent and two children in toques walk a dusting-of-snow path through banded badlands hoodoos toward a frozen river valley in low winter light](#photo: A parent and two children in toques walk a dusting-of-snow path through banded badlands hoodoos toward a frozen river valley in low winter light)
+
+[McMullen Island](https://www.albertaparks.ca/parks/central/midland-pp/information-facilities/day-use/mcmullen-island/) is open all year, with tables, signs, vault toilets, a paved link to the museum, and no direct river access. The [coal-mine site](https://www.albertaparks.ca/parks/central/midland-pp/information-facilities/day-use/midland-coal-mine/) is May 1 to October 6 only. Dinosaur Provincial Park is a different park, hours away.
+
+The warm room is the [Royal Tyrrell Museum](https://tyrrellmuseum.com/visit/hours_admission/): Tuesday to Sunday, 10:00 am to 5:00 pm until May 14, last ticket 3:30 pm, no entry after 4:00 pm, closed Mondays except holiday Mondays, and also closed December 21, 24, 25, and 28, 2026, plus January 1, 2027. Boxing Day is a Saturday, so go then. Family admission is $55, tax in, for two adults and children 7 to 17, plus $16 for a senior: $71 here. A child 6 or under is free and still needs a ticket. On December 24 and 25, choose another day. There is no public warm room.
+
+**Suits:** A short walk plus a building, especially Boxing Day.
+
+**When:** McMullen is year-round. Coal-mine trails are out of season. Museum hours above.
+
+**Cost:** The walk is day use. Museum $71 CAD for this family, tax in.
+
+**Warm up:** The museum until 5:00 pm on open days.
+
+**Honest limit:** No museum December 21, 24, 25, or 28. Cougars. Marked paths only. Timed tickets.
+
+## What a family of five actually spends
+
+The household is two adults 24 to 64, one senior, one youth 13 to 17, and one child of about eight. Figures are CAD, and zoo prices move by date.
+
+| Outing | This family of five | What the number assumes |
+| --- | --- | --- |
+| Crestwood lights, walking | $0 | Any night from December 11 to January 2 |
+| Sleigh, five seats | $150.30 | Five times $30.06. Ten nights only, December 11 to 27. None on December 14 to 17 or 24 to 26 |
+| City skating | $0 | Hawrelak rentals are extra. Ask for that day's price |
+| Toboggan hill | $0 | Only if the City has reopened it. Bring your own sled |
+| Strathcona snowshoes | $47.50 | Five times $9.50. Snowshoes need no day pass |
+| Zoominescence online | $71.90 | The gate is $79.11. Closed December 24 and 25 |
+| Gold Bar bird walk | No fee listed | December 20 only. Register ahead |
+| Legislature grounds and shows | $0 | Shows end December 19 |
+| Calgary ZOOLIGHTS | That day's from-price, plus $14 parking | Do not multiply the from-price by five |
+| Canmore day passes | $80, plus $15 to park | Parking is $0 on December 21 and 25. Rentals extra |
+| Royal Tyrrell Museum | $71 | Family $55 plus a senior at $16, tax in. Closed December 24 and 25 |
+
+Snowshoes plus online Zoominescence come to $119.40. Add the sleigh and the Edmonton core is $269.70. Canmore is $95 with parking, or $80 on a free-parking day, before rentals. The free nights stay free: Crestwood on foot, the Legislature grounds, and one afternoon in rented snowshoes make a full week for $47.50 in total.
+
+## When the wind changes the day
+
+Read the wind chill on the morning you go. The forecast carries it only for today, tonight, and tomorrow. The bands are the [Wind Chill Index](https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html). At minus 28 with no wind, or a wind chill of minus 28, the frostbite risk is the same. Wind is what makes the injury faster. If the two numbers disagree, obey the harsher one.
+
+:::box If the wind chill drops
+- **Minus 10 to minus 27:** Go. Shorten the standing. Full layers, dry mitts, and a covered face if you will be still.
+- **Minus 28 to minus 39:** Exposed skin can freeze in 10 to 30 minutes. Choose a short loop with a warm stop close by.
+- **Minus 40 to minus 47:** Exposed skin can freeze in 5 to 10 minutes. Cancel the hill, the ski, and the bird count.
+- **Minus 48 and colder:** Exposed skin can freeze in 2 to 5 minutes, and in under two minutes at minus 55. Keep to a short step out of the car.
+- **Sleigh, separate rule:** Candy Cane Lane cancels when the noon Edmonton Blatchford forecast puts ride-time air colder than minus 23 degrees Celsius. Wind chill does not count, and the afternoon does not get a second vote.
+:::
+
+> If someone is new to this cold, obey the harsher number.
+
+The sleigh can still go out in a hard wind, and it can cancel on a calm day that fails the air-temperature test. If the hill is closed or the ice is off, take the lights and a fire pit. A good December hour can be twenty minutes long.
+
+## The part they will remember
+
+What they carry home is rarely the hour that cost the most. It is a Crestwood sidewalk under red and white lights, a borrowed toque over an uncle's ears, the badlands pale at three with the museum still warm. Late December here is a long dark and a short walk that ends at a fire. The river freezes, the neighbourhood turns its lights on, and a visitor who arrived in a light jacket goes home able to describe the week.
+
+You do not have to work through all ten. Two free nights, one pair of rented snowshoes, and one booked evening will feel like a full visit if the layers are right and the closed things stay closed. If the spare toques run out, the cuff beanie, the fleece, and the black hoodie are at the end of this page. Then get them outside while they are here. The lights are already on.
+
+## Questions hosts actually ask
+
+**What is open outdoors in Edmonton on Christmas Day 2026?**
+Crestwood lights stay on, and the sleigh does not. Skating is free if the ice is in, and Victoria's exclusive hours pause from December 25 to January 1. Strathcona and Zoominescence are closed. Hills run only if the City has posted them open.
+
+**What if a visiting relative owns no winter gear?**
+Borrow boots, a shell, mitts, and a toque, over a dry layer and a fleece. Strathcona snowshoes are $9.50. Ask Hawrelak what skate rentals cost. The City has not posted that price.
+
+**What wind chill should cancel the day?**
+From minus 10 to minus 27, go and keep it short. From minus 28 to minus 39, bare skin can freeze in 10 to 30 minutes. From minus 40 to minus 47, skip the hill, the ski, and the bird count. The sleigh follows the noon Blatchford air temperature and cancels if ride time will be colder than minus 23 degrees Celsius.
+
+**Is outdoor skating in Edmonton free, and can we rent skates?**
+Admission is free. Hawrelak has rentals, bumper cars, and a concession, with no price posted. Victoria's pavilion is closed after a fire. City Hall ice is closed for the season.
+
+**Are Edmonton toboggan hills open in December 2026?**
+As of December 6, no. They closed on November 19 for thin snow. Check the status page that morning, and bring your own sled.
+
+**What works for grandparents who do not want a climb?**
+Legislature shows run on flat ground through December 19, with priority seating if mobility is an issue. Crestwood works from a car except on December 12 and 23. Victoria and Rundle have fire-pit windbreaks.
+
+**Is Calgary Zoo ZOOLIGHTS open on Christmas Day?**
+No. Christmas Eve and Boxing Day run 5:30 pm to 9:30 pm. On December 6 those nights started from $24.95 and $21.95, plus $14 to park. Santa's Polar Palace ends December 23.
+
+**Can we cut a Christmas tree near Edmonton?**
+Not near the city. The permit is free for 30 days, up to three trees under 2.5 metres. [Alberta's permit page](https://www.alberta.ca/personal-use-forest-products-permit) lists no sites from Edmonton to Red Deer. Rocky Mountain House and Edson are the closest areas it names.`,
+  },
+  {
     slug: "banff-in-december",
     title: "Banff in December: Christmas in the Rockies",
     dek: "Banff in December is a short, cold mountain town with a real Christmas calendar. Here is what is open in 2026, what it costs, and how to spend the short days.",
@@ -2569,6 +2920,16 @@ Photographs of these places are everywhere, and not one of them does the job, be
 // Answer-engine FAQ blocks for the 2026-06 wave — rendered on the article pages
 // and emitted as FAQPage JSON-LD. Concise, factual, drawn from each article.
 export const FAQS: Record<string, { q: string; a: string }[]> = {
+  "christmas-activities-alberta-visiting-relatives": [
+    { q: "What is open outdoors in Edmonton on Christmas Day 2026?", a: "Crestwood lights stay on, and the sleigh does not. Skating is free if the ice is in, and Victoria's exclusive hours pause from December 25 to January 1. Strathcona and Zoominescence are closed. Hills run only if the City has posted them open." },
+    { q: "What if a visiting relative owns no winter gear?", a: "Borrow boots, a shell, mitts, and a toque, over a dry layer and a fleece. Strathcona snowshoes are $9.50. Ask Hawrelak what skate rentals cost. The City has not posted that price." },
+    { q: "What wind chill should cancel the day?", a: "From minus 10 to minus 27, go and keep it short. From minus 28 to minus 39, bare skin can freeze in 10 to 30 minutes. From minus 40 to minus 47, skip the hill, the ski, and the bird count. The sleigh follows the noon Blatchford air temperature and cancels if ride time will be colder than minus 23 degrees Celsius." },
+    { q: "Is outdoor skating in Edmonton free, and can we rent skates?", a: "Admission is free. Hawrelak has rentals, bumper cars, and a concession, with no price posted. Victoria's pavilion is closed after a fire. City Hall ice is closed for the season." },
+    { q: "Are Edmonton toboggan hills open in December 2026?", a: "As of December 6, no. They closed on November 19 for thin snow. Check the status page that morning, and bring your own sled." },
+    { q: "What works for grandparents who do not want a climb?", a: "Legislature shows run on flat ground through December 19, with priority seating if mobility is an issue. Crestwood works from a car except on December 12 and 23. Victoria and Rundle have fire-pit windbreaks." },
+    { q: "Is Calgary Zoo ZOOLIGHTS open on Christmas Day?", a: "No. Christmas Eve and Boxing Day run 5:30 pm to 9:30 pm. On December 6 those nights started from $24.95 and $21.95, plus $14 to park. Santa's Polar Palace ends December 23." },
+    { q: "Can we cut a Christmas tree near Edmonton?", a: "Not near the city. The permit is free for 30 days, up to three trees under 2.5 metres. Alberta's permit page lists no sites from Edmonton to Red Deer. Rocky Mountain House and Edson are the closest areas it names." }
+  ],
   "banff-in-december": [
     { q: "What is Banff like in December?", a: "It is already winter. On the 1991 to 2020 climate normal, a December day in Banff averages about minus 4.6°C in the afternoon and about minus 13.4°C overnight, with about 23 cm of snow over the month. Daylight runs roughly eight hours at the start of the month and just under eight hours at the solstice. The Christmas market runs on set weekends through December 13, 2026. After that, the light walk, the ski hills, and Christmas dinners carry the town." },
     { q: "When is the Banff Christmas Market in 2026, and what do tickets cost?", a: "The market is at the Banff Heritage Train Station on November 19 to 22, November 27 to 29, December 3 to 6, and December 10 to 13, 2026. A Saturday or Sunday adult ticket is $16.50 before GST and fees. A Friday daytime adult ticket is $10, and a Friday evening adult ticket is $15. Children under 2 are free. Single-day tickets use a 20-minute arrival window and do not allow re-entry." },

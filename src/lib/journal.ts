@@ -83,6 +83,7 @@ export function getArticle(slug: string): Article | undefined {
 // Publish / last-refresh dates — feed sitemap <lastmod> and Article JSON-LD
 // (datePublished / dateModified). New 2026-06 wave dated to its publish day.
 const PUBLISHED: Record<string, string> = {
+  "christmas-activities-alberta-visiting-relatives": "2026-12-06T08:30:00-06:00",
   "banff-in-december": "2026-11-27T11:20:00-06:00",
   "romantic-winter-getaways-alberta": "2026-11-27T11:30:00-06:00",
   "backcountry-lodges-huts-winter": "2026-11-27T11:10:00-06:00",
